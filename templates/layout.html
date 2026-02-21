@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Collaborator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/choices.js/public/assets/styles/choices.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/choices.js/public/assets/scripts/choices.min.js"></script>
+</head>
+<body class="theme-dark">
+    <header class="top-nav">
+        <div class="nav-container">
+            <a href="/" class="nav-brand">
+                <span class="brand-name">The Collaborator</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="main-container">
+        {% block body %}{% endblock %}
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p>Connecting developers through shared code.</p>
+        </div>
+    </footer>
+</body>
+</html>

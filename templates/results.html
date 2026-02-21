@@ -1,0 +1,45 @@
+{% extends "layout.html" %}
+
+{% block body %}
+<div class="results-container">
+    <header class="results-header">
+        <h1>Connection Identified</h1>
+        <p class="subtitle">Exploring the path between <strong>{{ name1 }}</strong> and <strong>{{ name2 }}</strong></p>
+    </header>
+
+    {% if path %}
+    <div class="timeline">
+        {% for step in path %}
+        <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+                <div class="connection-card">
+                    <span class="developer-name">{{ step.dev1 }}</span>
+                    <span class="connector-text">worked on</span>
+                    <span class="tech-tag">{{ step.project }}</span>
+                    <span class="connector-text">with</span>
+                    <span class="developer-name">{{ step.dev2 }}</span>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+    <div class="results-footer">
+        <div class="separation-badge">
+            <span class="badge-label">Degrees of Separation:</span>
+            <span class="badge-value">{{ path|length }}</span>
+        </div>
+        <a href="/" class="btn-secondary">New Search</a>
+    </div>
+
+    {% else %}
+    <div class="no-path-card">
+        <div class="icon-warning">⚠️</div>
+        <h3>No Connection Found</h3>
+        <p>These two developers aren't connected within the current dataset.</p>
+        <a href="/" class="btn-secondary">Back to Search</a>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

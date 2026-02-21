@@ -1,0 +1,11 @@
+# This covers the files if they are in the main folder
+degrees.py
+util.py
+
+# This covers the files if they are inside the logic folder
+logic/degrees.py
+logic/util.py
+
+# This covers python cache
+__pycache__/
+*.pyc

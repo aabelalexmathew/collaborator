@@ -1,0 +1,36 @@
+id,project_name,year_started
+1,Linux Kernel,1991
+2,Python Interpreter,1991
+3,Git,2005
+4,JavaScript Engine,1995
+5,Go Language,2009
+6,LLVM,2003
+7,React,2013
+8,Ruby on Rails,2004
+9,jQuery,2006
+10,Node.js,2009
+11,TensorFlow,2015
+12,C++ Standard,1985
+13,Unix,1969
+14,Apollo 11 Guidance,1965
+15,TypeScript,2012
+16,Docker,2013
+17,Kubernetes,2014
+18,Terraform,2014
+19,Vue.js,2014
+20,Angular,2010
+21,Rust,2010
+22,Homebrew,2009
+23,Next.js,2016
+24,Elixir,2012
+25,Scala,2004
+26,WebAssembly,2015
+27,OpenAI GPT,2018
+28,Tailwind CSS,2017
+29,Laravel,2011
+30,GitHub Core,2008
+31,Babel,2014
+32,V8 Engine,2008
+33,Deno,2018
+34,Redux,2015
+35,Remix,2020
